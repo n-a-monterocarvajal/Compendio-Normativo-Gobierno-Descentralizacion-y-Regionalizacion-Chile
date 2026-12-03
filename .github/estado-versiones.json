@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "actualizado_utc": "2026-12-02T09:36:01+00:00",
+  "actualizado_utc": "2026-12-03T13:58:48+00:00",
   "fuentes": {
     "242302": {
       "id_norma": "242302",
@@ -5176,9 +5176,9 @@
     "141599": {
       "id_norma": "141599",
       "marcador": "Ley N.º 19.628, sobre protección de la vida privada.",
-      "titulo_bcn": "SOBRE PROTECCION DE LOS DATOS PERSONALES",
+      "titulo_bcn": "SOBRE PROTECCION DE LA VIDA PRIVADA",
       "vigencia_actual": {
-        "desde": "2026-12-01",
+        "desde": "2023-05-09",
         "hasta": "2027-10-14",
         "tipo": "2",
         "descripcion": "Última Versión"
@@ -5222,12 +5222,6 @@
         },
         {
           "desde": "2023-05-09",
-          "hasta": "2026-11-30",
-          "tipo": "1",
-          "descripcion": "Intermedio"
-        },
-        {
-          "desde": "2026-12-01",
           "hasta": "2027-10-14",
           "tipo": "2",
           "descripcion": "Última Versión"
@@ -5239,7 +5233,7 @@
           "descripcion": "Con Vigencia Diferida por Fecha"
         }
       ],
-      "fecha_version": "2026-12-01",
+      "fecha_version": "1999-08-28",
       "fecha_actualizacion_texto": "2026-12-01",
       "eventos_pendientes": [],
       "diferido": {
@@ -5248,11 +5242,11 @@
           {
             "clase": "diferido",
             "texto": "Tiene texto diferido",
-            "mensaje": "Con modificaciones que regirán a contar del 15-OCT-2027"
+            "mensaje": "Entra en vigencia el 15-OCT-2027"
           }
         ]
       },
-      "huella": "35ab638fd7709f3df233025aae25bece64822e2986ba658a46cc4273180e42ae",
+      "huella": "0060961c535aa6050a848cf4edcdf8733abeb72c18f7cd25290fad7d80183f3f",
       "estado": {
         "derogado": false,
         "derogacion_tacita": [],
