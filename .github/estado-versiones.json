@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "actualizado_utc": "2026-12-03T13:58:48+00:00",
+  "actualizado_utc": "2026-12-18T17:00:04+00:00",
   "fuentes": {
     "242302": {
       "id_norma": "242302",
@@ -1123,7 +1123,7 @@
       "marcador": "Decreto con Fuerza de Ley N.º 1-19.175, de 2005, del Ministerio del Interior, que fija el texto refundido, coordinado, sistematizado y actualizado de la Ley N.º 19.175, Orgánica Constitucional sobre Gobierno y Administración Regional.",
       "titulo_bcn": "FIJA EL TEXTO REFUNDIDO, COORDINADO, SISTEMATIZADO Y ACTUALIZADO DE LA LEY N° 19.175, ORGANICA CONSTITUCIONAL SOBRE GOBIERNO Y ADMINISTRACION REGIONAL",
       "vigencia_actual": {
-        "desde": "2026-02-16",
+        "desde": "2026-12-17",
         "hasta": "",
         "tipo": "2",
         "descripcion": "Última Versión"
@@ -1257,6 +1257,12 @@
         },
         {
           "desde": "2026-02-16",
+          "hasta": "2026-12-16",
+          "tipo": "1",
+          "descripcion": "Intermedio"
+        },
+        {
+          "desde": "2026-12-17",
           "hasta": "",
           "tipo": "2",
           "descripcion": "Última Versión"
@@ -1269,7 +1275,7 @@
         "presente": false,
         "alertas": []
       },
-      "huella": "7d8b4d558c0fbc963621caeec3f35bad5b073c4da9c69f8d88fe1588dabc7ef1",
+      "huella": "31aed99932fb77595e6b2199fc2fc5fc6110e6f4da52dc6f99ebd0f1717257b7",
       "estado": {
         "derogado": false,
         "derogacion_tacita": [],
@@ -1411,7 +1417,7 @@
       "marcador": "Decreto con Fuerza de Ley N.º 1, de 2006, del Ministerio del Interior, que fija el texto refundido, coordinado y sistematizado de la Ley N.º 18.695, Orgánica Constitucional de Municipalidades.",
       "titulo_bcn": "FIJA EL TEXTO REFUNDIDO, COORDINADO Y SISTEMATIZADO DE LA LEY Nº 18.695, ORGANICA CONSTITUCIONAL DE MUNICIPALIDADES",
       "vigencia_actual": {
-        "desde": "2026-08-12",
+        "desde": "2026-12-17",
         "hasta": "2222-02-01",
         "tipo": "2",
         "descripcion": "Última Versión"
@@ -1713,6 +1719,12 @@
         },
         {
           "desde": "2026-08-12",
+          "hasta": "2026-12-16",
+          "tipo": "1",
+          "descripcion": "Intermedio"
+        },
+        {
+          "desde": "2026-12-17",
           "hasta": "2222-02-01",
           "tipo": "2",
           "descripcion": "Última Versión"
@@ -1740,7 +1752,7 @@
           }
         ]
       },
-      "huella": "9fcbbc64f00a97f5905dc77cb23c18a7c1c5a7980aa07ca86f467bd4d36d0059",
+      "huella": "ce10e72d13466cb59aa68a4f8d16bc41e03973745656f0719570d542aca7a1d4",
       "estado": {
         "derogado": false,
         "derogacion_tacita": [],
@@ -4161,7 +4173,7 @@
       "marcador": "Decreto con Fuerza de Ley N.º 2, de 2017, del Ministerio Secretaría General de la Presidencia, que fija el texto refundido, coordinado y sistematizado de la Ley N.º 18.700, Orgánica Constitucional sobre Votaciones Populares y Escrutinios.",
       "titulo_bcn": "FIJA EL TEXTO REFUNDIDO, COORDINADO Y SISTEMATIZADO DE LA LEY Nº18.700, ORGÁNICA CONSTITUCIONAL SOBRE VOTACIONES POPULARES Y ESCRUTINIOS",
       "vigencia_actual": {
-        "desde": "2025-10-23",
+        "desde": "2026-12-17",
         "hasta": "",
         "tipo": "2",
         "descripcion": "Última Versión"
@@ -4235,6 +4247,12 @@
         },
         {
           "desde": "2025-10-23",
+          "hasta": "2026-12-16",
+          "tipo": "1",
+          "descripcion": "Intermedio"
+        },
+        {
+          "desde": "2026-12-17",
           "hasta": "",
           "tipo": "2",
           "descripcion": "Última Versión"
@@ -4247,7 +4265,7 @@
         "presente": false,
         "alertas": []
       },
-      "huella": "d0918cb0c616a49795474a30ee9065507cabdb598ea55349e5b9c3a64057c6b0",
+      "huella": "176996d4ebbcdcc0b33a3dfd3296873ce8b259d40ae8a09f0d88a128067fc401",
       "estado": {
         "derogado": false,
         "derogacion_tacita": [],
@@ -4311,8 +4329,8 @@
       "marcador": "Decreto con Fuerza de Ley N.º 4, de 2017, del Ministerio Secretaría General de la Presidencia, que fija el texto refundido, coordinado y sistematizado de la Ley N.º 18.603, Orgánica Constitucional de los Partidos Políticos.",
       "titulo_bcn": "FIJA EL TEXTO REFUNDIDO, COORDINADO Y SISTEMATIZADO DE LA LEY Nº 18.603, ORGÁNICA CONSTITUCIONAL DE LOS PARTIDOS POLÍTICOS",
       "vigencia_actual": {
-        "desde": "2021-02-16",
-        "hasta": "",
+        "desde": "2026-12-17",
+        "hasta": "2222-02-01",
         "tipo": "2",
         "descripcion": "Última Versión"
       },
@@ -4331,19 +4349,39 @@
         },
         {
           "desde": "2021-02-16",
-          "hasta": "",
+          "hasta": "2026-12-16",
+          "tipo": "1",
+          "descripcion": "Intermedio"
+        },
+        {
+          "desde": "2026-12-17",
+          "hasta": "2222-02-01",
           "tipo": "2",
           "descripcion": "Última Versión"
+        },
+        {
+          "desde": "2222-02-02",
+          "hasta": "",
+          "tipo": "8",
+          "descripcion": "Con Vigencia Diferida por Evento"
         }
       ],
       "fecha_version": "2017-09-06",
       "fecha_actualizacion_texto": "2017-09-06",
-      "eventos_pendientes": [],
+      "eventos_pendientes": [
+        "El artículo segundo transitorio de la Ley 21861, publicada el 17.12.2026, establece que las modificaciones introducidas en el presente artículo, entrarán en vigencia para el proceso que realice el Servicio Electoral el año siguiente al de la publicación de la presente ley en el Diario Oficial."
+      ],
       "diferido": {
-        "presente": false,
-        "alertas": []
+        "presente": true,
+        "alertas": [
+          {
+            "clase": "diferido",
+            "texto": "Tiene texto diferido",
+            "mensaje": "El artículo segundo transitorio de la Ley 21861, publicada el 17.12.2026, establece que las modificaciones introducidas en el presente artículo, entrarán en vigencia para el proceso que realice el Servicio Electoral el año siguiente al de la publicación de la presente ley en el Diario Oficial."
+          }
+        ]
       },
-      "huella": "3036e40787703f5922499a873a9b122daff49c099bd9c437a65b80492c5752ef",
+      "huella": "9343cdd98cfffff7439d18c333bcc7fbd0d92f76d02c4a1af2fdac089f2253d4",
       "estado": {
         "derogado": false,
         "derogacion_tacita": [],
