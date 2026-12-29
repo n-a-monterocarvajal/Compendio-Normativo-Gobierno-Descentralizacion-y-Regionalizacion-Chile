@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "actualizado_utc": "2026-12-18T17:00:04+00:00",
+  "actualizado_utc": "2026-12-29T19:18:11+00:00",
   "fuentes": {
     "242302": {
       "id_norma": "242302",
@@ -2296,7 +2296,7 @@
       "marcador": "Decreto con Fuerza de Ley N.º 1, de 1998, del Ministerio de Hacienda, que fija el texto refundido, coordinado, sistematizado y actualizado de la Ley N.º 17.235, sobre Impuesto Territorial.",
       "titulo_bcn": "FIJA TEXTO REFUNDIDO, COORDINADO, SISTEMATIZADO Y ACTUALIZADO DE LA LEY NUMERO 17.235 SOBRE IMPUESTO TERRITORIAL",
       "vigencia_actual": {
-        "desde": "2025-03-29",
+        "desde": "2026-12-24",
         "hasta": "2026-12-31",
         "tipo": "2",
         "descripcion": "Última Versión"
@@ -2454,6 +2454,12 @@
         },
         {
           "desde": "2025-03-29",
+          "hasta": "2026-12-23",
+          "tipo": "1",
+          "descripcion": "Intermedio"
+        },
+        {
+          "desde": "2026-12-24",
           "hasta": "2026-12-31",
           "tipo": "2",
           "descripcion": "Última Versión"
@@ -2478,7 +2484,7 @@
           }
         ]
       },
-      "huella": "75f966b9bec270ed44b67658cf54fb6850cd3fec7b2b05975a7c68fe66e7a240",
+      "huella": "3f16a0fa210ecd8d0aaddc55d135e72698abb66b73e74aa0e02f480e9d41fccc",
       "estado": {
         "derogado": false,
         "derogacion_tacita": [],
@@ -3644,7 +3650,7 @@
       "marcador": "Ley N.º 19.882, que regula nueva política de personal a los funcionarios públicos que indica.",
       "titulo_bcn": "REGULA NUEVA POLÍTICA DE PERSONAL A LOS FUNCIONARIOS PÚBLICOS QUE INDICA",
       "vigencia_actual": {
-        "desde": "2025-09-29",
+        "desde": "2026-12-24",
         "hasta": "",
         "tipo": "2",
         "descripcion": "Última Versión"
@@ -3802,6 +3808,12 @@
         },
         {
           "desde": "2025-09-29",
+          "hasta": "2026-12-23",
+          "tipo": "1",
+          "descripcion": "Intermedio"
+        },
+        {
+          "desde": "2026-12-24",
           "hasta": "",
           "tipo": "2",
           "descripcion": "Última Versión"
@@ -3814,7 +3826,7 @@
         "presente": false,
         "alertas": []
       },
-      "huella": "7da80532e02cfa666cb8ff5a6bd4d3f69febbf3e1a40047e4d7e02774a53a8cb",
+      "huella": "44b8c2357ec072baea771bc079afd55c60fb436a8a6c2ca72a76b1e0d0183b03",
       "estado": {
         "derogado": false,
         "derogacion_tacita": [],
