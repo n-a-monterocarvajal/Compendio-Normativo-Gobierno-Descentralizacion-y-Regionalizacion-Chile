@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "actualizado_utc": "2026-12-29T19:18:11+00:00",
+  "actualizado_utc": "2026-12-30T18:48:10+00:00",
   "fuentes": {
     "242302": {
       "id_norma": "242302",
@@ -1799,7 +1799,7 @@
       "titulo_bcn": "DECRETO LEY ORGANICO DE ADMINISTRACION FINANCIERA DEL ESTADO",
       "vigencia_actual": {
         "desde": "2024-12-12",
-        "hasta": "",
+        "hasta": "2027-06-24",
         "tipo": "2",
         "descripcion": "Última Versión"
       },
@@ -1938,19 +1938,31 @@
         },
         {
           "desde": "2024-12-12",
-          "hasta": "",
+          "hasta": "2027-06-24",
           "tipo": "2",
           "descripcion": "Última Versión"
+        },
+        {
+          "desde": "2027-06-25",
+          "hasta": "",
+          "tipo": "7",
+          "descripcion": "Con Vigencia Diferida por Fecha"
         }
       ],
       "fecha_version": "1975-11-28",
       "fecha_actualizacion_texto": "1975-11-28",
       "eventos_pendientes": [],
       "diferido": {
-        "presente": false,
-        "alertas": []
+        "presente": true,
+        "alertas": [
+          {
+            "clase": "diferido",
+            "texto": "Tiene texto diferido",
+            "mensaje": "Con modificaciones que regirán a contar del 25-JUN-2027"
+          }
+        ]
       },
-      "huella": "5744a861fb4530dd3231c43a395ab4e96cba8973101917654217aa95252ad482",
+      "huella": "d72928d85bdc80f40c1b8af98b5c7c2f2b9a3ae8874104fabaae3f3732d770c9",
       "estado": {
         "derogado": false,
         "derogacion_tacita": [],
