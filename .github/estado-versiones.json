@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "actualizado_utc": "2026-12-30T18:48:10+00:00",
+  "actualizado_utc": "2026-12-31T19:09:44+00:00",
   "fuentes": {
     "242302": {
       "id_norma": "242302",
@@ -1090,17 +1090,23 @@
       "marcador": "Ley N.º 21.730, que crea el Ministerio de Seguridad Pública.",
       "titulo_bcn": "CREA EL MINISTERIO DE SEGURIDAD PÚBLICA",
       "vigencia_actual": {
-        "desde": "2025-04-01",
+        "desde": "2026-12-24",
         "hasta": "",
-        "tipo": "3",
-        "descripcion": "Única"
+        "tipo": "2",
+        "descripcion": "Última Versión"
       },
       "vigencias": [
         {
           "desde": "2025-04-01",
+          "hasta": "2026-12-23",
+          "tipo": "0",
+          "descripcion": "Texto Original"
+        },
+        {
+          "desde": "2026-12-24",
           "hasta": "",
-          "tipo": "3",
-          "descripcion": "Única"
+          "tipo": "2",
+          "descripcion": "Última Versión"
         }
       ],
       "fecha_version": "2025-02-05",
@@ -1110,7 +1116,7 @@
         "presente": false,
         "alertas": []
       },
-      "huella": "d008ef7db1781e780cbfeea7846dd7f88dd69392ec0e0a386f231f43b9980841",
+      "huella": "738fcb372e0048189ccbd389790eae778e7c9e73da189325c3c74b507dbe3b0f",
       "estado": {
         "derogado": false,
         "derogacion_tacita": [],
@@ -3384,7 +3390,7 @@
       "marcador": "Ley N.º 19.296, que establece normas sobre asociaciones de funcionarios de la Administración del Estado.",
       "titulo_bcn": "ESTABLECE NORMAS SOBRE ASOCIACIONES DE FUNCIONARIOS DE LA ADMINISTRACION DEL ESTADO",
       "vigencia_actual": {
-        "desde": "2023-12-23",
+        "desde": "2026-12-24",
         "hasta": "2222-02-01",
         "tipo": "2",
         "descripcion": "Última Versión"
@@ -3446,6 +3452,12 @@
         },
         {
           "desde": "2023-12-23",
+          "hasta": "2026-12-23",
+          "tipo": "1",
+          "descripcion": "Intermedio"
+        },
+        {
+          "desde": "2026-12-24",
           "hasta": "2222-02-01",
           "tipo": "2",
           "descripcion": "Última Versión"
@@ -3473,7 +3485,7 @@
           }
         ]
       },
-      "huella": "1f6e7989a9d38d059b03e91d99b48bcd1949faa7b84a5628794e2b82f234f101",
+      "huella": "6e5b1f79627f8f2630f965ac4189ee8bffdb0d3da2dd81c51e5873a7df85d281",
       "estado": {
         "derogado": false,
         "derogacion_tacita": [],
@@ -3487,7 +3499,7 @@
       "titulo_bcn": "CONCEDE ASIGNACION DE MODERNIZACION Y OTROS BENEFICIOS QUE INDICA",
       "vigencia_actual": {
         "desde": "2026-02-05",
-        "hasta": "2222-02-01",
+        "hasta": "2026-12-31",
         "tipo": "2",
         "descripcion": "Última Versión"
       },
@@ -3566,9 +3578,15 @@
         },
         {
           "desde": "2026-02-05",
-          "hasta": "2222-02-01",
+          "hasta": "2026-12-31",
           "tipo": "2",
           "descripcion": "Última Versión"
+        },
+        {
+          "desde": "2027-01-01",
+          "hasta": "2222-02-01",
+          "tipo": "7",
+          "descripcion": "Con Vigencia Diferida por Fecha"
         },
         {
           "desde": "2222-02-02",
@@ -3588,11 +3606,11 @@
           {
             "clase": "diferido",
             "texto": "Tiene texto diferido",
-            "mensaje": "Las modificaciones a los artículos 6 y 7 de la presente norma, dispuestas por el artículo 120 de la ley 21770, publicada el 29.09.2025, entrarán en vigencia en el proceso de elaboración de metas e indicadores del año siguiente de publicada la ley, en conformidad al artículo trigésimo quinto transitorio de la citada norma."
+            "mensaje": "Las modificaciones a los artículos 6 y 7 de la presente norma, dispuestas por el artículo 120 de la ley 21770, publicada el 29.09.2025, entrarán en vigencia en el proceso de elaboración de metas e indicadores del año siguiente de publicada la ley, en conformidad al artículo trigésimo quinto transitorio de la citada norma.<br />Con modificaciones que regirán a contar del 01-ENE-2027"
           }
         ]
       },
-      "huella": "5cd60a4f9414bbb8b981504b714b458c825130edbc29d5e6d0800aadc4de4937",
+      "huella": "34e5b197fb7893a1472153c51f29c3573c513918be62c5ce2595bd91d5c8a662",
       "estado": {
         "derogado": false,
         "derogacion_tacita": [],
