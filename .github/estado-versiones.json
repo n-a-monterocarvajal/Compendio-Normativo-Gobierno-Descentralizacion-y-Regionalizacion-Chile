@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "actualizado_utc": "2026-12-31T19:09:44+00:00",
+  "actualizado_utc": "2027-01-01T19:09:57+00:00",
   "fuentes": {
     "242302": {
       "id_norma": "242302",
@@ -2110,8 +2110,8 @@
       "marcador": "Decreto N.º 2.385, de 1996, del Ministerio del Interior, que fija el texto refundido y sistematizado del Decreto Ley N.º 3.063, de 1979, sobre Rentas Municipales.",
       "titulo_bcn": "FIJA TEXTO REFUNDIDO Y SISTEMATIZADO DEL DECRETO LEY NUM. 3.063, DE 1979, SOBRE RENTAS MUNICIPALES",
       "vigencia_actual": {
-        "desde": "2026-11-01",
-        "hasta": "2026-12-31",
+        "desde": "2027-01-01",
+        "hasta": "2222-02-01",
         "tipo": "2",
         "descripcion": "Última Versión"
       },
@@ -2269,14 +2269,14 @@
         {
           "desde": "2026-11-01",
           "hasta": "2026-12-31",
-          "tipo": "2",
-          "descripcion": "Última Versión"
+          "tipo": "1",
+          "descripcion": "Intermedio"
         },
         {
           "desde": "2027-01-01",
           "hasta": "2222-02-01",
-          "tipo": "7",
-          "descripcion": "Con Vigencia Diferida por Fecha"
+          "tipo": "2",
+          "descripcion": "Última Versión"
         },
         {
           "desde": "2222-02-02",
@@ -2297,11 +2297,11 @@
           {
             "clase": "diferido",
             "texto": "Tiene texto diferido",
-            "mensaje": "Las modificaciones introducidas por la ley 21815 a la presente norma, entrarán en vigencia seis meses después de la publicación en el Diario Oficial del reglamento  que indica el artículo segundo transitorio de la citada ley.<br />Las modificaciones introducidas a la presente norma por el Título VI de la ley 21.040 entrarán en vigencia desde la fecha del traspaso del servicio educacional al Servicio Local respectivo.<br />Con modificaciones que regirán a contar del 01-ENE-2027"
+            "mensaje": "Las modificaciones introducidas por la ley 21815 a la presente norma, entrarán en vigencia seis meses después de la publicación en el Diario Oficial del reglamento  que indica el artículo segundo transitorio de la citada ley.<br />Las modificaciones introducidas a la presente norma por el Título VI de la ley 21.040 entrarán en vigencia desde la fecha del traspaso del servicio educacional al Servicio Local respectivo."
           }
         ]
       },
-      "huella": "0a418d849525d070a13bef18b552553eba3235989311d0c702747ba86595ae39",
+      "huella": "c87e8659b347dccffba35dd5b7d52745f2169eba46bbe7fb5b3e64fa87800518",
       "estado": {
         "derogado": false,
         "derogacion_tacita": [],
@@ -2314,8 +2314,8 @@
       "marcador": "Decreto con Fuerza de Ley N.º 1, de 1998, del Ministerio de Hacienda, que fija el texto refundido, coordinado, sistematizado y actualizado de la Ley N.º 17.235, sobre Impuesto Territorial.",
       "titulo_bcn": "FIJA TEXTO REFUNDIDO, COORDINADO, SISTEMATIZADO Y ACTUALIZADO DE LA LEY NUMERO 17.235 SOBRE IMPUESTO TERRITORIAL",
       "vigencia_actual": {
-        "desde": "2026-12-24",
-        "hasta": "2026-12-31",
+        "desde": "2027-01-01",
+        "hasta": "",
         "tipo": "2",
         "descripcion": "Última Versión"
       },
@@ -2479,30 +2479,24 @@
         {
           "desde": "2026-12-24",
           "hasta": "2026-12-31",
-          "tipo": "2",
-          "descripcion": "Última Versión"
+          "tipo": "1",
+          "descripcion": "Intermedio"
         },
         {
           "desde": "2027-01-01",
           "hasta": "",
-          "tipo": "7",
-          "descripcion": "Con Vigencia Diferida por Fecha"
+          "tipo": "2",
+          "descripcion": "Última Versión"
         }
       ],
       "fecha_version": "1998-12-16",
       "fecha_actualizacion_texto": "1998-12-16",
       "eventos_pendientes": [],
       "diferido": {
-        "presente": true,
-        "alertas": [
-          {
-            "clase": "diferido",
-            "texto": "Tiene texto diferido",
-            "mensaje": "Con modificaciones que regirán a contar del 01-ENE-2027"
-          }
-        ]
+        "presente": false,
+        "alertas": []
       },
-      "huella": "3f16a0fa210ecd8d0aaddc55d135e72698abb66b73e74aa0e02f480e9d41fccc",
+      "huella": "168e30cf2f158ea0f032686d194d8b2bc1c68ba1cb5c73281e2b26c7f2c42ecf",
       "estado": {
         "derogado": false,
         "derogacion_tacita": [],
@@ -3498,8 +3492,8 @@
       "marcador": "Ley N.º 19.553, que concede asignación de modernización y otros beneficios que indica.",
       "titulo_bcn": "CONCEDE ASIGNACION DE MODERNIZACION Y OTROS BENEFICIOS QUE INDICA",
       "vigencia_actual": {
-        "desde": "2026-02-05",
-        "hasta": "2026-12-31",
+        "desde": "2027-01-01",
+        "hasta": "2222-02-01",
         "tipo": "2",
         "descripcion": "Última Versión"
       },
@@ -3579,14 +3573,14 @@
         {
           "desde": "2026-02-05",
           "hasta": "2026-12-31",
-          "tipo": "2",
-          "descripcion": "Última Versión"
+          "tipo": "1",
+          "descripcion": "Intermedio"
         },
         {
           "desde": "2027-01-01",
           "hasta": "2222-02-01",
-          "tipo": "7",
-          "descripcion": "Con Vigencia Diferida por Fecha"
+          "tipo": "2",
+          "descripcion": "Última Versión"
         },
         {
           "desde": "2222-02-02",
@@ -3606,11 +3600,11 @@
           {
             "clase": "diferido",
             "texto": "Tiene texto diferido",
-            "mensaje": "Las modificaciones a los artículos 6 y 7 de la presente norma, dispuestas por el artículo 120 de la ley 21770, publicada el 29.09.2025, entrarán en vigencia en el proceso de elaboración de metas e indicadores del año siguiente de publicada la ley, en conformidad al artículo trigésimo quinto transitorio de la citada norma.<br />Con modificaciones que regirán a contar del 01-ENE-2027"
+            "mensaje": "Las modificaciones a los artículos 6 y 7 de la presente norma, dispuestas por el artículo 120 de la ley 21770, publicada el 29.09.2025, entrarán en vigencia en el proceso de elaboración de metas e indicadores del año siguiente de publicada la ley, en conformidad al artículo trigésimo quinto transitorio de la citada norma."
           }
         ]
       },
-      "huella": "34e5b197fb7893a1472153c51f29c3573c513918be62c5ce2595bd91d5c8a662",
+      "huella": "15eae613792da6d260eb91b336b36998f1c1271a849afcf7ea3d410c41408853",
       "estado": {
         "derogado": false,
         "derogacion_tacita": [],
@@ -5117,43 +5111,42 @@
       "marcador": "Resolución N.º 3, de 2020, de la Contraloría General de la República, que aprueba normativa del Sistema de Contabilidad General de la Nación para el sector municipal.",
       "titulo_bcn": "APRUEBA NORMATIVA DEL SISTEMA DE CONTABILIDAD GENERAL DE LA NACIÓN PARA EL SECTOR MUNICIPAL",
       "vigencia_actual": {
-        "desde": "2020-04-20",
-        "hasta": "2026-12-31",
-        "tipo": "3",
-        "descripcion": "Única"
+        "desde": "2027-01-01",
+        "hasta": "",
+        "tipo": "2",
+        "descripcion": "Última Versión"
       },
       "vigencias": [
         {
           "desde": "2020-04-20",
           "hasta": "2026-12-31",
-          "tipo": "3",
-          "descripcion": "Única"
+          "tipo": "0",
+          "descripcion": "Texto Original"
         },
         {
           "desde": "2027-01-01",
           "hasta": "",
-          "tipo": "9",
-          "descripcion": "Con Derogación Diferida por fecha"
+          "tipo": "2",
+          "descripcion": "Última Versión"
         }
       ],
-      "fecha_version": "2020-04-20",
+      "fecha_version": "2026-02-11",
       "fecha_actualizacion_texto": "2020-04-20",
       "eventos_pendientes": [],
       "diferido": {
-        "presente": true,
+        "presente": false,
+        "alertas": []
+      },
+      "huella": "fadbd8268cedb8e3e44644980c80805be0f0ada7bfe0a3061ff98c09601a0535",
+      "estado": {
+        "derogado": true,
+        "derogacion_tacita": [],
         "alertas": [
           {
-            "clase": "diferido",
-            "texto": "Tiene texto diferido",
-            "mensaje": "Será derogada el: 01-ENE-2027"
+            "clase": "derogado",
+            "mensaje": "Esta norma ha sido derogada el 01-ENE-2027"
           }
         ]
-      },
-      "huella": "ac15ee65bcefb1ac9ea6ba93ea817d422400d57c9af8331600f536f9d45e858e",
-      "estado": {
-        "derogado": false,
-        "derogacion_tacita": [],
-        "alertas": []
       },
       "version_vigente_indicada": ""
     },
