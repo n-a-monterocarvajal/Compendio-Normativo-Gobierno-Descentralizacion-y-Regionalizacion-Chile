@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "actualizado_utc": "2027-01-01T19:09:57+00:00",
+  "actualizado_utc": "2027-01-02T17:38:44+00:00",
   "fuentes": {
     "242302": {
       "id_norma": "242302",
@@ -2502,7 +2502,7 @@
         "derogacion_tacita": [],
         "alertas": []
       },
-      "version_vigente_indicada": ""
+      "version_vigente_indicada": "2027-01-01"
     },
     "207438": {
       "id_norma": "207438",
@@ -5106,47 +5106,36 @@
       },
       "version_vigente_indicada": ""
     },
-    "1144460": {
-      "id_norma": "1144460",
-      "marcador": "Resolución N.º 3, de 2020, de la Contraloría General de la República, que aprueba normativa del Sistema de Contabilidad General de la Nación para el sector municipal.",
-      "titulo_bcn": "APRUEBA NORMATIVA DEL SISTEMA DE CONTABILIDAD GENERAL DE LA NACIÓN PARA EL SECTOR MUNICIPAL",
+    "1221307": {
+      "id_norma": "1221307",
+      "marcador": "Resolución N.º 1, de 2026, de la Contraloría General de la República, que aprueba la Normativa del Sistema de Contabilidad General de la Nación para el Sector Público y Municipal (extracto).",
+      "titulo_bcn": "POR RESOLUCIÓN N° 1, DE 19 DE ENERO DE 2026, SE APROBÓ LA NORMATIVA DEL SISTEMA DE CONTABILIDAD GENERAL DE LA NACIÓN -A CONTINUACIÓN, EXTRACTADA-, CUYO TEXTO ÍNTEGRO SE ENCUENTRA PUBLICADO EN WWW.CONTRALORIA.CL",
       "vigencia_actual": {
-        "desde": "2027-01-01",
+        "desde": "2026-02-11",
         "hasta": "",
-        "tipo": "2",
-        "descripcion": "Última Versión"
+        "tipo": "3",
+        "descripcion": "Única"
       },
       "vigencias": [
         {
-          "desde": "2020-04-20",
-          "hasta": "2026-12-31",
-          "tipo": "0",
-          "descripcion": "Texto Original"
-        },
-        {
-          "desde": "2027-01-01",
+          "desde": "2026-02-11",
           "hasta": "",
-          "tipo": "2",
-          "descripcion": "Última Versión"
+          "tipo": "3",
+          "descripcion": "Única"
         }
       ],
       "fecha_version": "2026-02-11",
-      "fecha_actualizacion_texto": "2020-04-20",
+      "fecha_actualizacion_texto": "",
       "eventos_pendientes": [],
       "diferido": {
         "presente": false,
         "alertas": []
       },
-      "huella": "fadbd8268cedb8e3e44644980c80805be0f0ada7bfe0a3061ff98c09601a0535",
+      "huella": "5088c370c056d45680f0636d39350214fc270fdf272388b0cf36dd4c08e02d4b",
       "estado": {
-        "derogado": true,
+        "derogado": false,
         "derogacion_tacita": [],
-        "alertas": [
-          {
-            "clase": "derogado",
-            "mensaje": "Esta norma ha sido derogada el 01-ENE-2027"
-          }
-        ]
+        "alertas": []
       },
       "version_vigente_indicada": ""
     },
