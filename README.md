@@ -100,7 +100,7 @@ Las normas se agrupan en capítulos temáticos, que el PDF reproduce en su índi
 
 55. [Decreto N.º 2.421, de 1964, del Ministerio de Hacienda, que fija el texto refundido de la Ley de Organización y Atribuciones de la Contraloría General de la República.](https://www.bcn.cl/leychile/navegar?idNorma=18995)
 56. [Resolución N.º 36, de 2024, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón.](https://www.bcn.cl/leychile/navegar?idNorma=1209651)
-57. [Resolución N.º 3, de 2020, de la Contraloría General de la República, que aprueba normativa del Sistema de Contabilidad General de la Nación para el sector municipal.](https://www.bcn.cl/leychile/navegar?idNorma=1144460)
+57. [Resolución N.º 1, de 2026, de la Contraloría General de la República, que aprueba la Normativa del Sistema de Contabilidad General de la Nación para el Sector Público y Municipal (extracto).](https://www.bcn.cl/leychile/navegar?idNorma=1221307)
 58. [Ley N.º 20.285, sobre acceso a la información pública.](https://www.bcn.cl/leychile/navegar?idNorma=276363)
 59. [Decreto N.º 13, de 2009, del Ministerio Secretaría General de la Presidencia, que aprueba el Reglamento de la Ley N.º 20.285, sobre acceso a la información pública.](https://www.bcn.cl/leychile/navegar?idNorma=1001095)
 60. [Ley N.º 19.628, sobre protección de la vida privada.](https://www.bcn.cl/leychile/navegar?idNorma=141599)
@@ -127,7 +127,7 @@ Las normas se agrupan en capítulos temáticos, que el PDF reproduce en su índi
 75. [Ley N.º 18.287, que establece procedimiento ante los Juzgados de Policía Local.](https://www.bcn.cl/leychile/navegar?idNorma=29705)
 76. [Ley N.º 19.925, sobre expendio y consumo de bebidas alcohólicas.](https://www.bcn.cl/leychile/navegar?idNorma=220208)
 
-*◐ Norma de la que el compendio incluye solo una selección de su articulado, indicada bajo su título. Las demás normas se incluyen completas.*
+*◐ Norma de la que el compendio incluye solo una selección de su articulado, indicada bajo su título. Las demás normas se incluyen completas, salvo la Resolución N.º 1, de 2026, de la Contraloría General de la República, que Ley Chile publica en extracto; su texto íntegro está en [contraloria.cl](https://www.contraloria.cl).*
 
 *El alcance de la selección sigue las materias de la [Comisión de Gobierno, Descentralización y Regionalización del Senado](https://www.senado.cl/actividad-legislativa/comisiones/185). El índice se basa en el [Compendio de Legislación Municipal de Chile (Tirant lo Blanch, 3.ª ed., 2026)](https://www.editorialmetropolitana.cl/producto/compendio-de-legislacion-municipal-de-chile-3edicion/), el [Compendio de Gestión Pública de la BCN](https://www.bcn.cl/leychile/Consulta/listado_n_sel?_grupo_aporte=1737&agr=&comp=3&sub=) y la [recopilación de normas para la Administración del Estado de la Contraloría General de la República](https://www.ceacgr.cl/CEA/publicaciones.html).*
 
